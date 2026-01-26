@@ -27,5 +27,6 @@ export const Container = styled.div`
   img {
     max-width: 100%;
     display: block;
+    border-radius: 50%;
   }
 `
